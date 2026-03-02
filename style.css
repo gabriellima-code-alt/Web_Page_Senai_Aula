@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body {
+    background-color: rgb(193, 236, 253);
+    color: rgb(21, 21, 81);
+}
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+header{
+    z-index: 1000;
+    top: 0;
+    position: sticky;
+}
+.header{
+    background-color: rgb(156, 189, 255);   
+    padding: 10px 10px;
+}
+.header .container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.menu{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex; 
+    gap: 20px;
+    position: absolute;
+    right: 20px;
+    top: 15px;
+}
+.menu a {
+    text-decoration: none;
+    color: blue;
+    font-weight: bold;
+    
+}
+.logo img {
+    height:50px;
+    width:180px;
+}
+
+/*======== HERO ==========*/
+
+.hero{
+    background-color: rgb(31, 86, 168);
+    color: aliceblue;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+/*======== SECTION =======*/
+section{
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/*======== SOLUÇÕES =======*/
+#solucoes{
+    background-color: rgb(127, 208, 255);
+    color: blue;
+}
+
+/*======== FOOTER =======*/
+.footer {
+    background-color: rgb(31, 86, 168);
+    color: aliceblue;
+    text-align: center;
+    padding: 15px;
+}
